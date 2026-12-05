@@ -1,7 +1,7 @@
 {
   "name": "radar402-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for Radar402 \u2014 live token verdict + safety card and deep/forensic token reports, paid per call in USDC via x402.",
+  "version": "1.0.1",
+  "description": "MCP server for Radar402 — live token verdict + safety card and deep/forensic token reports, paid per call in USDC via x402.",
   "type": "module",
   "license": "MIT",
   "bin": {
@@ -31,5 +31,6 @@
     "@x402/svm": "^2.33.0",
     "viem": "^2.58.10",
     "zod": "^3.25.0"
-  }
+  },
+  "mcpName": "online.zero-orbit/radar402-mcp"
 }
